@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">lec1_Mod5</string>
+    <string name="hint_name">Nombre Completo</string>
+    <string name="hint_age">Edad</string>
+
+    <string name="radio_btn_est">Estudiante</string>
+    <string name="radio_btn_dev">Desarrollador/a</string>
+    <string name="radio_btn_prof">Profesor/a</string>
+
+    <string name="btn_gen_profile">Generar Perfil</string>
+    <string name="profile_textView"> Perfil Aquí </string>
+
+</resources>
